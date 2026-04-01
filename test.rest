@@ -1,0 +1,132 @@
+POST http://localhost:8000/auth/signup
+Content-Type: application/json
+
+{
+    "username": "benedict",
+    "email": "ben1adanyi@gmail.com",
+    "password": "typeshit"
+}
+
+###
+POST http://localhost:8000/auth/signup/admin
+Content-Type: application/json
+
+{
+    "username": "jighjigh",
+    "email": "gordonadanyi@gmail.com",
+    "password": "brandname",
+    "isAdmin": true
+}
+
+###
+POST http://localhost:8000/auth/login
+Content-Type: application/json
+
+{
+   "email": "ben1adanyi@gmail.com",
+    "password": "typeshit"
+}
+
+###
+POST http://localhost:8000/auth/token
+Content-Type: application/json
+
+{
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YmIzYTI5ODUxYmZjNDk4ZWM3NTg3ZSIsImlzQWRtaW4iOmZhbHNlLCJpYXQiOjE3NzUwMjgzNjIsImV4cCI6MTc3NTYzMzE2Mn0.sLux8XyISuW0GREyx-FDR-OLPEu1NJuj5Y_g46S4PWo"
+}
+
+###
+POST http://localhost:8000/products/add
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YmIzYWJiZmE4YmE3YjNjMzI2MDBjOSIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc3NTAwMDE4NCwiZXhwIjoxNzc1MDAxMDg0fQ.IWIdZkEzmhNnEnJAkewoyvG1a_IFp4zIniyQOkaQ5oQ
+Content-Type: application/json
+
+{
+    "name": "PLAYSTATION 5",
+    "description":"Brand new",
+    "price":1999,
+    "category":"69cc5a8a4e3b2a02eddba443",
+    "image":"image-url"
+}
+
+###
+GET http://localhost:8000/products
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YmIzYTI5ODUxYmZjNDk4ZWM3NTg3ZSIsImlzQWRtaW4iOmZhbHNlLCJpYXQiOjE3NzUwMjgzNzYsImV4cCI6MTc3NTAyOTI3Nn0.Ql5woSht0EzCMQWYi63OlTvXYvfKNWivyvfwXk7tIZo
+
+
+
+###
+GET http://localhost:8000/products/69cc5ad04e3b2a02eddba446
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YmIzYTI5ODUxYmZjNDk4ZWM3NTg3ZSIsImlzQWRtaW4iOmZhbHNlLCJpYXQiOjE3NzUwMjgzNzYsImV4cCI6MTc3NTAyOTI3Nn0.Ql5woSht0EzCMQWYi63OlTvXYvfKNWivyvfwXk7tIZo
+
+###
+PUT http://localhost:8000/products/69bfc2147a456f0fbb0928c7
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YmIzYWJiZmE4YmE3YjNjMzI2MDBjOSIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc3NDE3NDkzOCwiZXhwIjoxNzc0MTc1MjM4fQ.kAcy8NCmry745YAGDUKiFcJHCXvDJYLCK_lznu5LmLc
+Content-Type: application/json
+
+{
+    "name": "DELL LATITUDE 7290",
+    "description":"Brand new",
+    "price":2399,
+    "category":"69cc5a8a4e3b2a02eddba443",
+    "image":"image-url"
+}
+
+###
+DELETE http://localhost:8000/products/69bfbb0ea5e09b29dcd51b2a
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YmIzYWJiZmE4YmE3YjNjMzI2MDBjOSIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc3NDE3NDYyNCwiZXhwIjoxNzc0MTc0OTI0fQ.kwiBW_YN1kadUT-UaEtjkRyx-eIu-22IhrhAsQ9rJYs
+
+####
+
+POST http://localhost:8000/category/add
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YmIzYWJiZmE4YmE3YjNjMzI2MDBjOSIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc3NTAwMDE4NCwiZXhwIjoxNzc1MDAxMDg0fQ.IWIdZkEzmhNnEnJAkewoyvG1a_IFp4zIniyQOkaQ5oQ
+Content-Type: application/json
+
+{
+    "name": "CONSOLES"
+}
+
+###
+GET http://localhost:8000/category
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YmIzYWJiZmE4YmE3YjNjMzI2MDBjOSIsImlzQWRtaW4iOnRydWUsImlhdCI6MTc3NTAwMDE4NCwiZXhwIjoxNzc1MDAxMDg0fQ.IWIdZkEzmhNnEnJAkewoyvG1a_IFp4zIniyQOkaQ5oQ
+
+###
+POST http://localhost:8000/cart/add
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YmIzYTI5ODUxYmZjNDk4ZWM3NTg3ZSIsImlzQWRtaW4iOmZhbHNlLCJpYXQiOjE3NzUwMjgzNzYsImV4cCI6MTc3NTAyOTI3Nn0.Ql5woSht0EzCMQWYi63OlTvXYvfKNWivyvfwXk7tIZo
+Content-Type: application/json
+
+{
+    "productId": "69cc5ad04e3b2a02eddba446",
+    "quantity":6
+}
+
+###
+GET http://localhost:8000/cart
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YmIzYTI5ODUxYmZjNDk4ZWM3NTg3ZSIsImlzQWRtaW4iOmZhbHNlLCJpYXQiOjE3NzUwNDA4NDUsImV4cCI6MTc3NTA0MTc0NX0.A6fwzECmWVVUVJ1p2yPBK3TqbZtqJ39kkPSMeWqzELs
+
+
+
+
+###
+DELETE http://localhost:8000/cart/69cc5ad04e3b2a02eddba446
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YmIzYTI5ODUxYmZjNDk4ZWM3NTg3ZSIsImlzQWRtaW4iOmZhbHNlLCJpYXQiOjE3NzUwMjgzNzYsImV4cCI6MTc3NTAyOTI3Nn0.Ql5woSht0EzCMQWYi63OlTvXYvfKNWivyvfwXk7tIZo
+Content-Type: application/json	
+
+{
+    "quantity":1
+}
+
+###
+POST http://localhost:8000/api/orders/checkout
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YmIzYTI5ODUxYmZjNDk4ZWM3NTg3ZSIsImlzQWRtaW4iOmZhbHNlLCJpYXQiOjE3NzUwMzYzMTAsImV4cCI6MTc3NTAzNzIxMH0.UXM_tfg7V0yudQqKDDl5oN-3Cp0lUMyKlesAPQ5BFrE
+Content-Type: application/json
+
+{
+    "shippingAddress": {
+        "fullName": "Gordon Adanyi",
+        "phone": "08134011350",
+        "address": "Lagos",
+        "city": "Lagos",
+        "state": "Lagos",
+        "country": "Nigeria"
+    }
+}

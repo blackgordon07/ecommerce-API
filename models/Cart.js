@@ -1,0 +1,29 @@
+const mongoose = require('mongoose')
+
+const CartSchema = mongoose.Schema({
+    user:{
+        type: mongoose.Schema.Types.ObjectId,
+        ref: 'User',
+        required: true
+    },
+    items: [{
+        product:{
+            type: mongoose.Schema.Types.ObjectId,
+            ref: 'Product'
+        },
+        name: String,
+        price: Number,
+        image: String,
+        quantity:{
+            type: Number,
+            default: 1
+        }
+    }],
+    totalPrice:{
+        type: Number,
+        default:0
+    }
+},{timestamps: true})
+
+const Cart = mongoose.model('Cart', CartSchema)
+module.exports = Cart
